@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TC02_APIChaining">
+    <test name="TC02_APIChaining">
+        <classes>
+            <class name="APIAutomation.TestCases.TC02_APIChaining"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TC02_Admin_Messages">
+
+    <parameter name="browser" value=""/>
+    <parameter name="env" value=""/>
+    <parameter name="headless" value=""/>
+    <parameter name="username" value=""/>
+    <parameter name="password" value=""/>
+
+    <test name="TC02_Admin_Messages">
+        <classes>
+            <class name="Framework.TestCases.TC02_Admin_Messages"/>
+        </classes>
+    </test>
+</suite>
+
+
+
+        
