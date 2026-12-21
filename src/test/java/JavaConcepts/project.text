@@ -1,0 +1,110 @@
+The Project aims to automate the UI of an E-Commerce application using Selenium WebDriver & API of an inventory using RestAssured Library along with TestNG.
+
+It is a simple, easy to build framework which is Test Data Driven with Page Factory Model Pattern & uses Properties files along with TestNG Parameters Annotation to pass the required test data.
+
+Wherever possible, we use "JavaFaker" library to generate random dynamic Test Data as well.
+
+The project uses Extent reporting to generate reports.
+
+We use the following OOP Concepts in the framework:
+
+  . Class - All the Elements, Methods, Method Calls & Object creations are done inside classes.
+  . Object - Objects are used to call Methods, Variables & also for Constructor creation for passing the driver object.
+  . Polymorphism - We use Method Overloading for methods like Implicit Wait with default & customized waiting times.
+  . Abstraction - We use Interfaces to store final variables (constants) in the framework.
+  . Encapsulation - We used the public, private & default access modifiers for Methods & Variables wherever required.
+
+There are 2 branches with "main" being the final branch.
+
+All code will be pushed to our branch & PR should be raised which would be merged into main branch after due review process.
+
+For API Automation, we have used API Chaining to retrieve the Bearer Token using the @Before Annotations & passing them to the @Test & @After annotations.
+
+All the Bearer Tokens expire in 10 mins.
+
+We use Swagger UI for understanding all the endpoints in the project.
+
+About the UI Project:
+
+The E-Commerce application has a Register, Login, Search Product & Purchase
+modules.
+
+Based on the Acceptance Criteria, we have created suites (ex: Smoke Suite)
+to execute the test cases.
+
+We execute a wide range of positive & negative test cases there by
+increasing the Test Coverage.
+
+All Test Cases have a @Before Annotation for Pre-Conditions.
+The actual test case is written using the @Test Annotation.
+The Post Condition is written using an @After Annotation.
+
+We use AssertJ Library for our Hard Assertions.
+We have not used any Soft Assertions.
+
+The Project has a CI/CD integration with Jenkins & we have
+set up multiple jobs to execute the Test Suites accordingly.
+
+We also use Cron Jobs to execute the Test Suites.
+
+AI Testing:
+I have decent knowledge on using AI for Test Automation.
+I'm good at understanding and using CoPilot for Automation.
+I'm aware of the latest E2E AI based Test Automation tools like Applitools Autonomous.
+Aware of implementing Automation concepts like Self-Healing, random Test Data Generation
+and generating Automation Scripts using NLP (Natural Language Processing).
+
+Manual Tester:
+
+We get the requirements from BA/PM.
+We analyse the requirements & start our hands-on on the app.
+Once we understand the requirements, we start writing our TCs.
+If possible, we will try to segregate the TCs into Smoke, Unit & Integration TCs. If not, we do it at a later point of time.
+We upload the TCs to Zephyr & update the TC statuses as "DRAFT".
+We inform our BA/PM to take a look at the TCs in Zephyr for the requirement
+& wait for their approval.
+Once the TCs are approved, the BA/PM updates the statuses
+to "APPROVED" on Zephyr.
+If at all there is any feedback on the TCs, we work on them and update it on Zephyr.
+Once all the TCs for the Requirement are approved, we wait for the build with this requirement.
+Once the build is ready and requirement is confirmed in the build, we will
+start our Manual Testing based on the TCs which are already approved.
+During the Testing, if at all we encounter any bugs we raise them on Jira. If it's a show-stopper/blocker we wait for the fix. We retest the bug and continue our testing.
+If it's not a show-stopper/blocker, we raise the bug on Jira and continue with the rest of our Functional Testing.
+
+Since these TCs are newly designed, we might even perform Regression if needed.
+
+Typical Day for a Manual Tester:
+We login to Jira & check our Dashboard for any pending/newly assigned issues.
+
+We start our work on the Backlog Items.
+
+If required, we provide KT for Automation Team & help in automating the pending TCs which are executed manually based on RTM.
+
+Automation Engineer:
+
+We start our day by checking the Regression Results (If at all Regression is setup on Jenkins. If not, leave this part).
+
+We analyse the Regression Results & make necessary adjustments (It can be either related to Test Data or code).
+
+We check our Jira Dashboard & RTM for our Automation Tasks.
+
+We start designing our Automation Test Cases after receiving KT from Functional Testers in our own git branch.
+
+We follow POM/PFM in a data driven framework & we use Java OOPs Concepts like Class, Object, Polymorphism, Inheritance & Encapsulation along with TestNG & automate our TCs.
+
+Once the TCs are automated, we perform Sanity Testing on our machines.
+
+Once the Sanity Testing is completed, we push the code & test data to our branch & we raise a merge request (MR).
+
+Our Manager/TL will review the MR & if at all we get any feedback for our MR, we implement & push again to the same request.
+
+Once our MR is accepted, we make sure the Suite file is put for execution on jenkins. If some TCs are part of Daily/Weekly Regression, we categorize them accordingly.
+
+Every time a new build is ready for testing, we wait for confirmation from our Functional Testers & trigger our Smoke TCs on Jenkins. Based on the Smoke Testing results, we start triggering our other Automation TCs.
+
+If at all any TC fails, we analyse the failure. If it is due to automation code or test data, we fix it and run a Sanity Test on it.
+If it is due to a functional issue, we take it up with the Functional Testing Team who will decide to raise a jira issue.
+
+Once execution is completed, we share the automation reports.
+Participate in the code review sessions & peer reviews.

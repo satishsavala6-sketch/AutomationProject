@@ -1,0 +1,42 @@
+11-Nov-2026:
+
+1. Verify if a person is eligible to vote. Minimum age is 18 YO.
+2. Verify if a person is eligible to vote. Males-18 & Females - 21 minimum age.
+3. Write a program with a nested loop (5 outer, 4 inner) & count the no. of iterations.
+4. Write a program to find out Prime Numbers b/w 1 & 100.
+5. Compare if 2 arrays have common elements & print the total no. of common elements.
+
+13-Nov-26:
+6. Reverse a String and verify if it is a palindrome.
+7. Find the sum of numbers in the String "H4DeRAb4D".
+8. Find out if your name contains vowels.
+
+19-Nov-26:
+9. Convert an Array List to an array without hardcoding any values.
+10. Find the total number of vowels in the String:
+
+" India eye a breakthrough before tea on Day 1 of the 1st Test against New Zealand, with Henry Nicholls and Glenn Phillips
+leading the hosts' recovery in Wellington. Nicholls has held the fort from one end, reaching his fifty off 110 balls, while Phillips
+has changed gears after surviving a close call."
+
+11. Find the sum of numbers in the String "Th1ru4anantha6u7a3"
+12. Arrange the characters in the String in ascending order: "Hyderabad".
+
+22-Nov-26:
+13. Automate the login scenario on https://practicesoftwaretesting.com/
+14. Find the total number of search results for "Pliers" on https://practicesoftwaretesting.com/
+
+24-Nov-2026:
+15. Search a product & open it. Verify if the product description is present.
+
+25-Nov-2026:
+16. Convert a Hashset to an Array.
+17. Convert an Array to a Treeset.
+
+26-Nov-2026:
+19. Verify the Product Search option.
+
+28-Nov-2026:
+16. Verify the Price Range Slider.
+17. Write Test cases for AC-5,6,7 & automate them:
+https://testsmith-io.github.io/practice-software-testing/#/user-stories/v3
